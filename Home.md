@@ -1,1 +1,1 @@
-Welcome to the Clases-de-protocolos-2017 wiki!
+Welcome to the Clases-de-protocolos-2017!
